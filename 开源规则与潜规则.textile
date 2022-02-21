@@ -1,0 +1,12 @@
+一、规则
+# 如何为开源做贡献：https://opensourceway.community/open-source-guide/how-to-contribute/  
+# 在 GitHub 上贡献开源项目的一般步骤：https://www.lhsz.xyz/read/nixzhu-dev-blog/2016-02-17-contribute-on-github.md
+  
+二、潜规则
+# 六个开源软件开发的“潜规则”:https://developer.aliyun.com/article/185685
+# 六个社区开发的潜规则 ：https://www.linuxprobe.com/six-open-source.html
+# 社区规则与潜规则：https://segmentfault.com/a/1190000040341636
+
+三、结论
+1、潜规则也是规则，在提升影响力和运营好社区需要遵守的
+2、潜规则是一种文化，是社区中潜移默化中形成的；
